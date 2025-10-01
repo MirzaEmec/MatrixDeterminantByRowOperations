@@ -1,6 +1,6 @@
 def get_matrix():
     n = int(input("Enter the size of the square matrix (n): "))
-    print("Enter the matrix row by row, with elements separated by spaces:")
+    print("Enter the matrix row by row, with elements separated by SPACES:")
     matrix = []
     for i in range(n):
         row = list(map(int, input(f"Row {i+1}: ").split()))
@@ -42,4 +42,5 @@ def main():
     print("Determinant:", det)
 
 if __name__ == "__main__":
+
     main()
